@@ -1,0 +1,212 @@
+{
+  "categories": [
+    {
+      "id": "cat-electronics",
+      "name": "Electronics",
+      "description": "Consumer electronics and accessories"
+    },
+    {
+      "id": "cat-office",
+      "name": "Office Supplies",
+      "description": "Daily stationery and office necessities"
+    },
+    {
+      "id": "cat-furniture",
+      "name": "Furniture",
+      "description": "Office desks, chairs, and storage equipment"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-techline",
+      "name": "Techline Distributors",
+      "email": "sales@techline.example",
+      "phone": "+1-800-555-2100",
+      "address": "1080 Innovation Way, San Jose, CA"
+    },
+    {
+      "id": "sup-officeco",
+      "name": "OfficeCo Essentials",
+      "email": "hello@officeco.example",
+      "phone": "+1-800-555-3100",
+      "address": "942 Paper Trail, Austin, TX"
+    },
+    {
+      "id": "sup-comfortworks",
+      "name": "ComfortWorks",
+      "email": "support@comfortworks.example",
+      "phone": "+1-800-555-4100",
+      "address": "662 Harbor Road, Seattle, WA"
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "wh-west",
+      "name": "West Coast DC",
+      "location": "Oakland, CA"
+    },
+    {
+      "id": "wh-central",
+      "name": "Central Hub",
+      "location": "Denver, CO"
+    },
+    {
+      "id": "wh-east",
+      "name": "East Coast DC",
+      "location": "Newark, NJ"
+    }
+  ],
+  "items": [
+    {
+      "id": "itm-4k-monitor",
+      "sku": "MN-4K-27",
+      "name": "27\" 4K Monitor",
+      "description": "Ultra HD IPS display with adjustable stand",
+      "categoryId": "cat-electronics",
+      "supplierId": "sup-techline",
+      "unit": "pcs",
+      "reorderLevel": 10,
+      "costPrice": 300,
+      "salePrice": 399,
+      "quantityOnHand": 58,
+      "updatedAt": "2025-11-08T10:03:52.798Z"
+    },
+    {
+      "id": "itm-erg-chair",
+      "sku": "CH-ERG-01",
+      "name": "Ergonomic Office Chair",
+      "description": "Mesh back chair with lumbar support and adjustable height",
+      "categoryId": "cat-furniture",
+      "supplierId": "sup-comfortworks",
+      "unit": "pcs",
+      "reorderLevel": 12,
+      "costPrice": 140,
+      "salePrice": 229,
+      "quantityOnHand": 34
+    },
+    {
+      "id": "itm-gel-pens",
+      "sku": "PN-GEL-20",
+      "name": "Gel Pen Set (20 pack)",
+      "description": "Quick-dry gel pens with assorted colors",
+      "categoryId": "cat-office",
+      "supplierId": "sup-officeco",
+      "unit": "packs",
+      "reorderLevel": 40,
+      "costPrice": 9,
+      "salePrice": 18,
+      "quantityOnHand": 120
+    }
+  ],
+  "stockMovements": [
+    {
+      "id": "mov-001",
+      "itemId": "itm-4k-monitor",
+      "warehouseId": "wh-west",
+      "type": "in",
+      "quantity": 30,
+      "reference": "PO-2025-1001",
+      "note": "Initial stock from supplier",
+      "createdAt": "2025-10-01T10:00:00.000Z"
+    },
+    {
+      "id": "mov-002",
+      "itemId": "itm-4k-monitor",
+      "warehouseId": "wh-east",
+      "type": "in",
+      "quantity": 28,
+      "reference": "PO-2025-1013",
+      "note": "Backordered shipment",
+      "createdAt": "2025-10-12T14:15:00.000Z"
+    },
+    {
+      "id": "mov-003",
+      "itemId": "itm-erg-chair",
+      "warehouseId": "wh-central",
+      "type": "in",
+      "quantity": 40,
+      "reference": "PO-2025-1020",
+      "note": "Bulk order",
+      "createdAt": "2025-09-22T09:30:00.000Z"
+    },
+    {
+      "id": "mov-004",
+      "itemId": "itm-erg-chair",
+      "warehouseId": "wh-central",
+      "type": "out",
+      "quantity": 6,
+      "reference": "SO-2025-501",
+      "note": "Shipped to retail client",
+      "createdAt": "2025-10-05T11:45:00.000Z"
+    },
+    {
+      "id": "mov-005",
+      "itemId": "itm-gel-pens",
+      "warehouseId": "wh-east",
+      "type": "in",
+      "quantity": 150,
+      "reference": "PO-2025-1099",
+      "note": "New stock arrival",
+      "createdAt": "2025-09-14T08:10:00.000Z"
+    },
+    {
+      "id": "mov-006",
+      "itemId": "itm-gel-pens",
+      "warehouseId": "wh-east",
+      "type": "out",
+      "quantity": 30,
+      "reference": "SO-2025-530",
+      "note": "Wholesale shipment",
+      "createdAt": "2025-10-03T16:05:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-owner",
+      "fullName": "Ada Middleton",
+      "email": "ada@insightmanager.example",
+      "role": "owner",
+      "status": "active",
+      "title": "Founder & CEO",
+      "phone": "+1-415-555-1010",
+      "lastLoginAt": "2025-11-02T09:45:00.000Z",
+      "createdAt": "2024-01-08T12:30:00.000Z",
+      "updatedAt": "2025-11-02T09:45:00.000Z"
+    },
+    {
+      "id": "usr-ops-manager",
+      "fullName": "Miguel Rivera",
+      "email": "miguel@insightmanager.example",
+      "role": "manager",
+      "status": "active",
+      "title": "Operations Manager",
+      "phone": "+1-415-555-2020",
+      "lastLoginAt": "2025-11-07T14:20:00.000Z",
+      "createdAt": "2024-05-17T10:15:00.000Z",
+      "updatedAt": "2025-11-07T14:20:00.000Z"
+    },
+    {
+      "id": "usr-warehouse-lead",
+      "fullName": "Priya Patel",
+      "email": "priya@insightmanager.example",
+      "role": "staff",
+      "status": "active",
+      "title": "Warehouse Lead",
+      "phone": "+1-415-555-3030",
+      "lastLoginAt": "2025-11-06T07:05:00.000Z",
+      "createdAt": "2024-08-21T08:00:00.000Z",
+      "updatedAt": "2025-11-06T07:05:00.000Z"
+    },
+    {
+      "id": "usr-analyst",
+      "fullName": "Lina Chen",
+      "email": "lina@insightmanager.example",
+      "role": "viewer",
+      "status": "invited",
+      "title": "Inventory Analyst",
+      "phone": "+1-415-555-4040",
+      "createdAt": "2025-10-25T11:50:00.000Z",
+      "updatedAt": "2025-10-25T11:50:00.000Z"
+    }
+  ]
+}
